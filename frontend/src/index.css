@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@source "../../**/*.vue";   /* ← importante */
+
+@font-face { /* tus Tropiline */ }
+.logo-text { font-family: 'Tropiline LogoOnly'; color: #306067; }
+
+/* TODO tu CSS glass-effect, navbar-style, header-bg, etc. */
